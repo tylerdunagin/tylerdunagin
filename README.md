@@ -1,35 +1,27 @@
 # Tyler Dunagin
 
-I build AI-assisted operating systems for essential-service businesses.
+I build companies that do essential work, and the AI-powered tools their people run on.
 
-Not software companies. Actual field operations — multifamily turns,
-water-loss risk, EFI calibration shops, career intelligence platforms.
-The common thread: industries where the work is physical, the margins
-are tight, and the data infrastructure is basically nonexistent.
+The companies came first. My best software started with buyers I already had and a process I was already running by hand. I build it on AI models that already exist.
 
-Most of what's pinned here I built to run inside businesses I operate
-or own. Some of it started as a solution to a problem I couldn't find
-anyone else solving. All of it is in production or pilot-ready.
+I'm based in Cleveland, Ohio. Three sons. I build cars with my dad.
 
-I'm based in Northeast Ohio. Three sons. I build cars with my dad.
+## Companies
 
----
+- **Turnserv**: construction and property services for large real estate owners. No. 459 on the 2024 Inc. 5000, 60 people in five markets.
+- **ApartmentPainters.com** and **ApartmentFlooring.com**: painting and flooring for owners with hundreds of units.
+- **Liquid Liner**: a patented refinishing system.
+- **Merecrest**: my holding company.
 
-**Turnserv** — multifamily operations platform, Inc. 5000 #459 (2024),
-four states, Sherwin-Williams distribution channel
+## Software
 
-**Fathom Assurance** — water-loss readiness records for CRE owners,
-insurers, and lenders
+- **Fathom Readiness**: water-loss readiness records for owners, insurers and lenders. [fathomreadiness.com](https://fathomreadiness.com)
+- **Lennoxly**: reads what a person's experience proves and maps it to roles worth their time. [lennoxly.com](https://lennoxly.com)
+- **Saved Seat**: groups see who's coming each week, and one tap says you're in. [savedseat.app](https://savedseat.app)
+- **Field**: takes a property walkthrough from booked to signed proposal.
+- **TurnConnect**: large property owners book work across their portfolios on one schedule.
+- **Cleave**: reads a company's P&L and surfaces the value-add opportunities.
 
-**Dexterly** — calibration intelligence for Holley EFI performance shops
+The code for these lives in private repositories.
 
-**Lennoxly** — career intelligence that decodes capability signals and
-maps them to real job listings
-
-**TurnConnect** — field-facing service scheduling, live in production
-
-**TurnSense** — AI sales agent with a self-improving meta-learning loop
-
----
-
-tyler.dunagin@merecrest.com
+tylerjdunagin@gmail.com
